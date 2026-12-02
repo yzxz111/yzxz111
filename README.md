@@ -48,4 +48,22 @@
 
 ---
 
+### 创意作品 · 湖南警察学院 3D 校园交互漫游
+
+基于公开卫星影像与校园实拍参考，采用 **Blender 参数化建模 + Three.js WebGL** 构建的三维校园实时漫游网页。支持 **30+ 校园地标检索与 49 张实景图文对照**、**日间 / 黄昏 / 夜景 / 烟雨**四景实时光影、**南北门第一人称漫步**与高清截图 / GLB 导出，并通过几何量化与 Meshopt + Gzip 打包优化加载性能。
+
+<div align="center">
+
+<a href="https://yzxzone.top/">
+  <img src="./assets/campus-3d-banner.jpg" alt="湖南警察学院 3D 数字校园交互漫游（点击在线体验）" width="100%" />
+</a>
+
+<br/>
+
+**[▶ 点击在线体验：湖南警察学院 3D 校园漫游 (yzxzone.top)](https://yzxzone.top/)** · 免安装，桌面端 / 手机浏览器直接访问
+
+</div>
+
+---
+
 > 更多交互式链路演练、Eval 评测可视化与一键投递摘要，见 **[https://yzxz111.github.io](https://yzxz111.github.io)**
